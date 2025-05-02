@@ -1,24 +1,27 @@
-# Nuxt dev/build outputs
-.output
-.data
-.nuxt
-.nitro
-.cache
-dist
+# Nuxt build/dev files
+.nuxt/
+.output/
+.cache/
+dist/
+.nitro/
+.data/
 
-# Node dependencies
-node_modules
+# Node modules
+node_modules/
 
 # Logs
-logs
+logs/
 *.log
 
-# Misc
-.DS_Store
-.fleet
-.idea
+# Vercel build
+.vercel/
 
-# Local env files
+# Env
 .env
 .env.*
 !.env.example
+
+# System junk
+.DS_Store
+.idea/
+.vscode/

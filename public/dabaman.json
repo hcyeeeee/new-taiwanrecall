@@ -1,0 +1,4183 @@
+{
+  "T2": {
+    "type": "02",
+    "typeName": "區域立委",
+    "detail": [
+      {
+        "cityNo": "1",
+        "cityName": "基隆市",
+        "areas": [
+          {
+            "areaNo": "1",
+            "areaName": "基隆市",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "邱紹祐",
+                "party": "家庭基本收入",
+                "ticket": 2361,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "黃傑陽",
+                "party": "無",
+                "ticket": 1331,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "謝海菁",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 8192,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "王醒之",
+                "party": "無",
+                "ticket": 37260,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "林沛祥",
+                "party": "國民黨",
+                "ticket": 91986,
+                "winner": "*",
+                "baname": "基隆絕沛",
+                "baurl": "LINPEIHSIANG",
+                "balink": "https://linktr.ee/keelungreplay",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 6,
+                "candName": "鄭文婷",
+                "party": "民進黨",
+                "ticket": 69741,
+                "winner": "*",
+                "baname": "基隆市公共事務學會",
+                "baurl": "CHENGWENTING",
+                "balink": "",
+                "status": "一階補件中"
+              },
+              {
+                "candNo": 7,
+                "candName": "張之豪",
+                "party": "民進黨",
+                "ticket": 69741,
+                "winner": "*",
+                "baname": "基隆市公共事務學會",
+                "baurl": "CHANGCHIHHAO",
+                "balink": "",
+                "status": "一階補件中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "2",
+        "cityName": "台北市",
+        "areas": [
+          {
+            "areaNo": "2",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "吳思瑤",
+                "party": "民進黨",
+                "ticket": 91958,
+                "winner": "*",
+                "baname": "地動刪瑤",
+                "baurl": "WuSzuYao",
+                "balink": "https://linktr.ee/wushibage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "張斯綱",
+                "party": "國民黨",
+                "ticket": 71837,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "賴宗育",
+                "party": "人民民主黨",
+                "ticket": 836,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "侯漢廷",
+                "party": "無",
+                "ticket": 28510,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "張臺勝",
+                "party": "人民最大黨",
+                "ticket": 161,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "胡金城",
+                "party": "人民最大黨",
+                "ticket": 255,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "許盛鋒",
+                "party": "無",
+                "ticket": 231,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 8,
+                "candName": "陳執中",
+                "party": "台灣雙語無法黨",
+                "ticket": 950,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "3",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "熊嘉玲",
+                "party": "制度救世島",
+                "ticket": 968,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "何梅娟",
+                "party": "人民最大黨",
+                "ticket": 1741,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "王世堅",
+                "party": "民進黨",
+                "ticket": 111605,
+                "winner": "*",
+                "baname": "王牌殲滅者",
+                "baurl": "WANGSHIHCHIEN",
+                "balink": "https://linktr.ee/Wangbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 4,
+                "candName": "郭啟源",
+                "party": "統促黨",
+                "ticket": 305,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "游淑慧",
+                "party": "國民黨",
+                "ticket": 69754,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "4",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "余新造",
+                "party": "人民最大黨",
+                "ticket": 596,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳源發",
+                "party": "無",
+                "ticket": 1851,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "謝佩芬",
+                "party": "民進黨",
+                "ticket": 89850,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "高士恩",
+                "party": "制度救世島",
+                "ticket": 195,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "王鴻薇",
+                "party": "國民黨",
+                "ticket": 105050,
+                "winner": "*",
+                "baname": "山除薇害",
+                "baurl": "wanghungwei",
+                "balink": "https://linktr.ee/wanghongwei2025gg",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 6,
+                "candName": "楊時睿",
+                "party": "台灣維新",
+                "ticket": 1378,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "陳一郎",
+                "party": "台灣雙語無法黨",
+                "ticket": 1107,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "5",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "李彥秀",
+                "party": "國民黨",
+                "ticket": 112743,
+                "winner": "*",
+                "baname": "港湖除銹",
+                "baurl": "LEEYENHSIU",
+                "balink": "https://linktr.ee/recall.giansiu",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "吳欣岱",
+                "party": "台灣基進黨",
+                "ticket": 26382,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "高嘉瑜",
+                "party": "民進黨",
+                "ticket": 95241,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "黃啟彬",
+                "party": "制度救世島",
+                "ticket": 422,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "林秋彤",
+                "party": "台灣整復師聯盟工黨",
+                "ticket": 1881,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "6",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "鍾小平",
+                "party": "國民黨",
+                "ticket": 57634,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳燕玉",
+                "party": "無",
+                "ticket": 194,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "許敬民",
+                "party": "合一行動聯盟",
+                "ticket": 174,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "林志成",
+                "party": "無",
+                "ticket": 138,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "于美人",
+                "party": "無",
+                "ticket": 38913,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "蘇 諍",
+                "party": "經濟黨",
+                "ticket": 472,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "吳沛憶",
+                "party": "民進黨",
+                "ticket": 66932,
+                "winner": "*",
+                "baname": "憶事吳成",
+                "baurl": "WUPEIYI",
+                "balink": "https://linktr.ee/peibage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 8,
+                "candName": "孫智麗",
+                "party": "無",
+                "ticket": 1489,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 9,
+                "candName": "張華特",
+                "party": "台灣麻將最大黨",
+                "ticket": 692,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 10,
+                "candName": "李慧曦",
+                "party": "司法改革黨",
+                "ticket": 1502,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "7",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "張雪卿",
+                "party": "制度救世島",
+                "ticket": 896,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "苗博雅",
+                "party": "社會民主黨",
+                "ticket": 74375,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "崔建章",
+                "party": "台灣雙語無法黨",
+                "ticket": 2202,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "羅智強",
+                "party": "國民黨",
+                "ticket": 87973,
+                "winner": "*",
+                "baname": "大安強強滾",
+                "baurl": "LOCHIHCHIANG",
+                "balink": "https://www.daanreboot.tw",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 5,
+                "candName": "朱翊銘",
+                "party": "台灣維新",
+                "ticket": 660,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "8",
+            "areaName": "第7選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "李承龍",
+                "party": "中華愛國同心黨",
+                "ticket": 310,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "徐巧芯",
+                "party": "國民黨",
+                "ticket": 89727,
+                "winner": "*",
+                "baname": "剷除黑芯",
+                "baurl": "HSUCHIAOHSIN",
+                "balink": "https://linktr.ee/recallhsu900",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "羅 丹",
+                "party": "台灣維新",
+                "ticket": 1073,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳韋安",
+                "party": "無",
+                "ticket": 3286,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "許淑華",
+                "party": "民進黨",
+                "ticket": 76113,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "9",
+            "areaName": "第8選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "劉佩玲",
+                "party": "台灣維新",
+                "ticket": 1122,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "賴士葆",
+                "party": "國民黨",
+                "ticket": 87099,
+                "winner": "*",
+                "baname": "文山退葆",
+                "baurl": "LaiShyhBao",
+                "balink": "https://linktr.ee/banish.laishyhbao",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "王閔生",
+                "party": "民進黨",
+                "ticket": 59490,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "賴宣任",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 6374,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "夏萬浪",
+                "party": "無",
+                "ticket": 761,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "張其祿",
+                "party": "民眾黨",
+                "ticket": 28335,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "張維學",
+                "party": "無",
+                "ticket": 201,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 8,
+                "candName": "胡之壯",
+                "party": "興中同盟會",
+                "ticket": 136,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "3",
+        "cityName": "新北市",
+        "areas": [
+          {
+            "areaNo": "10",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "徐百弟",
+                "party": "台灣維新",
+                "ticket": 2633,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "何博文",
+                "party": "民進黨",
+                "ticket": 106454,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "游清池",
+                "party": "制度救世島",
+                "ticket": 1867,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "洪孟楷",
+                "party": "國民黨",
+                "ticket": 158596,
+                "winner": "*",
+                "baname": "罷洪!!刻不容楷",
+                "baurl": "HungMongKai",
+                "balink": "https://linktr.ee/nomorered",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 5,
+                "candName": "翁藤原",
+                "party": "統促黨",
+                "ticket": 570,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "11",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林淑芬",
+                "party": "民進黨",
+                "ticket": 118544,
+                "winner": "*",
+                "baname": "罷免林淑芬",
+                "baurl": "LinShuFen",
+                "balink": "https://linktr.ee/shubage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 2,
+                "candName": "何淯笙",
+                "party": "統促黨",
+                "ticket": 4845,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "李有宜",
+                "party": "民眾黨",
+                "ticket": 84393,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "12",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "蔡明堂",
+                "party": "國民黨",
+                "ticket": 79828,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "蘇卿彥",
+                "party": "無",
+                "ticket": 4805,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "李坤城",
+                "party": "民進黨",
+                "ticket": 100141,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LEEKUENCHENG",
+                "balink": "https://linktr.ee/carbage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 4,
+                "candName": "陳東雲",
+                "party": "無",
+                "ticket": 3094,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "13",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "洪懿馥",
+                "party": "無",
+                "ticket": 14840,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "吳秉叡",
+                "party": "民進黨",
+                "ticket": 107772,
+                "winner": "*",
+                "baname": "",
+                "baurl": "WuPingJui",
+                "balink": "https://linktr.ee/bibage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 3,
+                "candName": "蘇輝湟",
+                "party": "無",
+                "ticket": 1924,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "蔣欣璋",
+                "party": "國民黨",
+                "ticket": 89121,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "邱吉均",
+                "party": "制度救世島",
+                "ticket": 1002,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "14",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "蘇巧慧",
+                "party": "民進黨",
+                "ticket": 98586,
+                "winner": "*",
+                "baname": "去怋除穢",
+                "baurl": "SuChiaoHui",
+                "balink": "https://linktr.ee/subage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "洪佳君",
+                "party": "國民黨",
+                "ticket": 83424,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "15",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "黃淑珍",
+                "party": "司法改革黨",
+                "ticket": 7450,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "林國春",
+                "party": "國民黨",
+                "ticket": 74652,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "張宏陸",
+                "party": "民進黨",
+                "ticket": 78847,
+                "winner": "*",
+                "baname": "走投無陸",
+                "baurl": "CHANGHUNGLU",
+                "balink": "",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "16",
+            "areaName": "第7選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "葉元之",
+                "party": "國民黨",
+                "ticket": 78134,
+                "winner": "*",
+                "baname": "板橋大刪元",
+                "baurl": "YEHYUANCHIH",
+                "balink": "https://barya.tw/progress/",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "羅致政",
+                "party": "民進黨",
+                "ticket": 75841,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "劉書婷",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 15479,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "17",
+            "areaName": "第8選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "吳 崢",
+                "party": "民進黨",
+                "ticket": 77763,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "邱臣遠",
+                "party": "民眾黨",
+                "ticket": 42759,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "張智倫",
+                "party": "國民黨",
+                "ticket": 89808,
+                "winner": "*",
+                "baname": "倫刪立舒",
+                "baurl": "ChangChihLun",
+                "balink": "https://linktr.ee/bettershuanghe",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "18",
+            "areaName": "第9選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林德福",
+                "party": "國民黨",
+                "ticket": 98260,
+                "winner": "*",
+                "baname": "無獻清林",
+                "baurl": "LINTEFU",
+                "balink": "https://linktr.ee/bettershuanghe",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "莊銘淵",
+                "party": "民進黨",
+                "ticket": 50613,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳愷寧",
+                "party": "台灣維新",
+                "ticket": 21345,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳乃瑜",
+                "party": "民進黨",
+                "ticket": 21345,
+                "winner": "*",
+                "baname": "除瑜回收",
+                "baurl": "CHENNAIYU",
+                "balink": "",
+                "work": "議員",
+                "status": "一階補件中"
+              }
+            ]
+          },
+          {
+            "areaNo": "19",
+            "areaName": "第10選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "孟藹倫",
+                "party": "人民最大黨",
+                "ticket": 3319,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "袁 興",
+                "party": "無",
+                "ticket": 2608,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "吳琪銘",
+                "party": "民進黨",
+                "ticket": 103437,
+                "winner": "*",
+                "baname": "去怋除穢",
+                "baurl": "wuchiming",
+                "balink": "https://linktr.ee/subage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 4,
+                "candName": "林金結",
+                "party": "國民黨",
+                "ticket": 95147,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "20",
+            "areaName": "第11選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "羅明才",
+                "party": "國民黨",
+                "ticket": 123399,
+                "winner": "*",
+                "baname": "拔羅波",
+                "baurl": "Lomingtsai",
+                "balink": "https://linktr.ee/baluobo1111",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "鄭添泉",
+                "party": "無",
+                "ticket": 2208,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "魏趨安",
+                "party": "制度救世島",
+                "ticket": 915,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "張家榛",
+                "party": "人民最大黨",
+                "ticket": 4038,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "陳 聖",
+                "party": "中華婦女黨",
+                "ticket": 1029,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "曾柏瑜",
+                "party": "民進黨",
+                "ticket": 76237,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "21",
+            "areaName": "第12選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "黃瑞傳",
+                "party": "無",
+                "ticket": 2348,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "楊木火",
+                "party": "無",
+                "ticket": 1023,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "李佳蒨",
+                "party": "台灣雙語無法黨",
+                "ticket": 3170,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳長志",
+                "party": "台灣維新",
+                "ticket": 980,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "賴品妤",
+                "party": "民進黨",
+                "ticket": 81937,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "廖先翔",
+                "party": "國民黨",
+                "ticket": 92489,
+                "winner": "*",
+                "baname": "齊心斷翔",
+                "baurl": "LIAOHsienHsiang",
+                "balink": "https://linktr.ee/12scissorkick",
+                "status": "二階連署中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "4",
+        "cityName": "桃園市",
+        "areas": [
+          {
+            "areaNo": "22",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "馬治薇",
+                "party": "無",
+                "ticket": 20600,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "鄭運鵬",
+                "party": "民進黨",
+                "ticket": 103466,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "牛煦庭",
+                "party": "國民黨",
+                "ticket": 116571,
+                "winner": "*",
+                "baname": "桃園罷牛",
+                "baurl": "NIUHsuTing",
+                "balink": "https://linktr.ee/birdcrushcow",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "23",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "黃世杰",
+                "party": "民進黨",
+                "ticket": 102468,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳志豪",
+                "party": "統促黨",
+                "ticket": 1912,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "王思玟",
+                "party": "無",
+                "ticket": 7127,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "涂權吉",
+                "party": "國民黨",
+                "ticket": 103697,
+                "winner": "*",
+                "baname": "全力一擊",
+                "baurl": "TuChuanChi",
+                "balink": "https://sites.google.com/view/taoyuanboxerrecall/",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "24",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "戴 浙",
+                "party": "制度救世島",
+                "ticket": 721,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "游智彬",
+                "party": "新黨",
+                "ticket": 8280,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "魯明哲",
+                "party": "國民黨",
+                "ticket": 102056,
+                "winner": "*",
+                "baname": "壢拔魯蛋",
+                "baurl": "LuMingChe",
+                "balink": "https://linktr.ee/chunglirecall",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 4,
+                "candName": "徐鶯慈",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 11258,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "彭俊豪",
+                "party": "民進黨",
+                "ticket": 95581,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "25",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "范綱祥",
+                "party": "民進黨",
+                "ticket": 83183,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "甘乃迪",
+                "party": "台灣國民黨",
+                "ticket": 3293,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "萬美玲",
+                "party": "國民黨",
+                "ticket": 119430,
+                "winner": "*",
+                "baname": "萬罷了沒拉",
+                "baurl": "WanMeiLing",
+                "balink": "https://linkgoods.com/wanbyela444",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 4,
+                "candName": "黃明莉",
+                "party": "無",
+                "ticket": 9426,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "26",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "劉仁照",
+                "party": "民進黨",
+                "ticket": 69022,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "呂玉玲",
+                "party": "國民黨",
+                "ticket": 89372,
+                "winner": "*",
+                "baname": "罷呂清玲",
+                "baurl": "LUYULING",
+                "balink": "https://linktr.ee/recalllu0604",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "賴香伶",
+                "party": "民眾黨",
+                "ticket": 43691,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "易乃文",
+                "party": "司法改革黨",
+                "ticket": 1580,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "27",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "葉堂宇",
+                "party": "無",
+                "ticket": 2523,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "趙正宇",
+                "party": "無",
+                "ticket": 76346,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "李慕妍",
+                "party": "民眾黨",
+                "ticket": 35183,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "邱若華",
+                "party": "國民黨",
+                "ticket": 81513,
+                "winner": "*",
+                "baname": "桃六刪邱",
+                "baurl": "ChiuJoHua",
+                "balink": "https://sites.google.com/view/recallt6chiu",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 5,
+                "candName": "翁紹庭",
+                "party": "人民最大黨",
+                "ticket": 890,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "劉睿宸",
+                "party": "復康聯盟黨",
+                "ticket": 2689,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "5",
+        "cityName": "新竹縣",
+        "areas": [
+          {
+            "areaNo": "28",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "劉復嵐",
+                "party": "台灣維新",
+                "ticket": 1392,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "徐欣瑩",
+                "party": "國民黨",
+                "ticket": 84959,
+                "winner": "*",
+                "baname": "除舊汰欣",
+                "baurl": "HsuHsinYing",
+                "balink": "https://linktr.ee/recall.hsu.hsin.ying",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "劉台穠",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 4610,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "余筱菁",
+                "party": "台灣綠黨",
+                "ticket": 15557,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "詹紀緹",
+                "party": "民進黨",
+                "ticket": 45445,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "29",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "王婉諭",
+                "party": "時代力量",
+                "ticket": 63566,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "曾聖凱",
+                "party": "民進黨",
+                "ticket": 30738,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "林思銘",
+                "party": "國民黨",
+                "ticket": 76608,
+                "winner": "*",
+                "baname": "撕除惡銘",
+                "baurl": "LINSZUMING",
+                "balink": "https://linktr.ee/recall.lsm",
+                "status": "二階連署中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "6",
+        "cityName": "新竹市",
+        "areas": [
+          {
+            "areaNo": "30",
+            "areaName": "新竹市",
+            "tickets": [
+              {
+                "candNo": 0,
+                "candName": "高虹安",
+                "party": "無",
+                "ticket": 0,
+                "winner": "*",
+                "baname": "罷免高虹安：風城安心上路",
+                "baurl": "KaoHungAn",
+                "balink": "https://portaly.cc/hc.thebigrecall",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 1,
+                "candName": "趙福龍",
+                "party": "制度救世島",
+                "ticket": 249,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "楊清華",
+                "party": "司法改革黨",
+                "ticket": 566,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "柯美蘭",
+                "party": "無",
+                "ticket": 51663,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "王榮德",
+                "party": "無",
+                "ticket": 405,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "林志潔",
+                "party": "民進黨",
+                "ticket": 83298,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "邱顯智",
+                "party": "時代力量",
+                "ticket": 33023,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "鄭正鈐",
+                "party": "國民黨",
+                "ticket": 92014,
+                "winner": "*",
+                "baname": "罷鈐反中",
+                "baurl": "ChengChengChien",
+                "balink": "https://www.facebook.com/share/1DjPofSkwv/?mibextid=LQQJ4d",
+                "status": "二階連署中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "7",
+        "cityName": "苗栗縣",
+        "areas": [
+          {
+            "areaNo": "31",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "康世明",
+                "party": "民進黨",
+                "ticket": 60358,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳超明",
+                "party": "無",
+                "ticket": 79521,
+                "winner": "*",
+                "baname": "超無作為",
+                "baurl": "CHENCHAOMING",
+                "balink": "https://sites.google.com/view/ba-miaoli-lawmaker/index?authuser=0",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "徐筱菁",
+                "party": "民進黨",
+                "ticket": 79521,
+                "winner": "*",
+                "baname": "",
+                "baurl": "HSUHSIAOCHING",
+                "balink": "",
+                "work": "議員",
+                "status": "一階補件中"
+              }
+            ]
+          },
+          {
+            "areaNo": "32",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "邱鎮軍",
+                "party": "國民黨",
+                "ticket": 60358,
+                "winner": "",
+                "baname": "刪鎮出局",
+                "baurl": "CHIUCHENGCHUN",
+                "balink": "https://sites.google.com/view/ba-miaoli-lawmaker/index?authuser=0",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "31",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "曾玟學",
+                "party": "無",
+                "ticket": 89111,
+                "winner": "*",
+                "baname": "",
+                "baurl": "TSENGWENHSUEH",
+                "balink": "",
+                "work": "議員",
+                "status": "一階補件中"
+              }
+            ]
+          },
+          {
+            "areaNo": "31",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "陳春暖",
+                "party": "民進黨",
+                "ticket": 89111,
+                "winner": "*",
+                "baname": "",
+                "baurl": "CHENCHUNNUAN",
+                "balink": "",
+                "work": "議員",
+                "status": "一階補件中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "8",
+        "cityName": "台中市",
+        "areas": [
+          {
+            "areaNo": "33",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "蔡壁如",
+                "party": "民眾黨",
+                "ticket": 72634,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "賴信全",
+                "party": "無",
+                "ticket": 3742,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "劉燈鐘",
+                "party": "無",
+                "ticket": 4685,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "蔡其昌",
+                "party": "民進黨",
+                "ticket": 79884,
+                "winner": "*",
+                "baname": "割蔡聯盟",
+                "baurl": "TSAICHICHANG",
+                "balink": "https://linktr.ee/gibage",
+                "status": "一階補件中"
+              }
+            ]
+          },
+          {
+            "areaNo": "34",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "顏寬恒",
+                "party": "國民黨",
+                "ticket": 118962,
+                "winner": "*",
+                "baname": "中二解顏",
+                "baurl": "YenKuanHeng",
+                "balink": "https://bento.me/taichung2jyen",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "林靜儀",
+                "party": "民進黨",
+                "ticket": 96151,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "洪麗華",
+                "party": "司法正義黨",
+                "ticket": 6331,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "紀銘修",
+                "party": "無",
+                "ticket": 2232,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "35",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "張烱春",
+                "party": "司法改革黨",
+                "ticket": 4368,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "謝子涵",
+                "party": "民進黨",
+                "ticket": 80128,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "楊瓊瓔",
+                "party": "國民黨",
+                "ticket": 106306,
+                "winner": "*",
+                "baname": "中三拒瓔",
+                "baurl": "YANGCHIUNGYING",
+                "balink": "https://linktr.ee/recallvote_taichung3rd",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "36",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "張廖萬堅",
+                "party": "民進黨",
+                "ticket": 113350,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "廖偉翔",
+                "party": "國民黨",
+                "ticket": 119740,
+                "winner": "*",
+                "baname": "台中覺醒．展翅廢翔",
+                "baurl": "LIAOWEIHSIANG",
+                "balink": "https://linktr.ee/tc4.recall",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "林中翊",
+                "party": "台灣雙語無法黨",
+                "ticket": 1661,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳志彬",
+                "party": "無",
+                "ticket": 3824,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "李海碩",
+                "party": "台灣雙語無法黨",
+                "ticket": 792,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "37",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "彭振芳",
+                "party": "司法改革黨",
+                "ticket": 2647,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "蔡善雯",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 9266,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳維新",
+                "party": "無",
+                "ticket": 4224,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "黃健豪",
+                "party": "國民黨",
+                "ticket": 134706,
+                "winner": "*",
+                "baname": "北北屯斷健行動",
+                "baurl": "HUANGCHIENHAO",
+                "balink": "https://recallvotetaichung.org/",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 5,
+                "candName": "苗豐隆",
+                "party": "無",
+                "ticket": 718,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "謝旻汎",
+                "party": "台灣雙語無法黨",
+                "ticket": 2113,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "莊競程",
+                "party": "民進黨",
+                "ticket": 107357,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 8,
+                "candName": "林澤培",
+                "party": "統促黨",
+                "ticket": 285,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "38",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "羅廷瑋",
+                "party": "國民黨",
+                "ticket": 103630,
+                "winner": "*",
+                "baname": "敲羅行動",
+                "baurl": "TingWeiLo",
+                "balink": "https://linktr.ee/beat__low",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "紀文清",
+                "party": "無",
+                "ticket": 1532,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "賀姿華",
+                "party": "無",
+                "ticket": 2972,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "江肇國",
+                "party": "民進黨",
+                "ticket": 88674,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "黃千庭",
+                "party": "統促黨",
+                "ticket": 2091,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "39",
+            "areaName": "第7選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林家興",
+                "party": "國民黨",
+                "ticket": 95549,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "何欣純",
+                "party": "民進黨",
+                "ticket": 132235,
+                "winner": "*",
+                "baname": "罷免何欣純",
+                "baurl": "HOHSINCHUN",
+                "balink": "https://linktr.ee/hobage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "林振東",
+                "party": "司法改革黨",
+                "ticket": 5911,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "40",
+            "areaName": "第8選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "江啟臣",
+                "party": "國民黨",
+                "ticket": 88651,
+                "winner": "*",
+                "baname": "一罷擊臣",
+                "baurl": "CHIANGCHICHEN",
+                "balink": "https://linktr.ee/taichung8th.recall",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "謝志忠",
+                "party": "民進黨",
+                "ticket": 64542,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "9",
+        "cityName": "彰化縣",
+        "areas": [
+          {
+            "areaNo": "41",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "陳秀寳",
+                "party": "民進黨",
+                "ticket": 98437,
+                "winner": "*",
+                "baname": "",
+                "baurl": "CHENHSIUPAO",
+                "balink": "https://linktr.ee/barbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 2,
+                "candName": "蘇群傑",
+                "party": "無",
+                "ticket": 5503,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "阮厚爵",
+                "party": "國民黨",
+                "ticket": 76448,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "42",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "黃秀芳",
+                "party": "民進黨",
+                "ticket": 90688,
+                "winner": "*",
+                "baname": "",
+                "baurl": "HUANGSHIOUFANG",
+                "balink": "https://linktr.ee/funbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 2,
+                "candName": "楊曜聰",
+                "party": "國民黨",
+                "ticket": 81403,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "43",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "洪建興",
+                "party": "無",
+                "ticket": 4908,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "謝衣鳯",
+                "party": "國民黨",
+                "ticket": 97681,
+                "winner": "*",
+                "baname": "罷免缺衣不可",
+                "baurl": "HSIEHYIFONG",
+                "balink": "https://www.threads.net/@bamain_c1feng",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "吳音寧",
+                "party": "民進黨",
+                "ticket": 78473,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "桂麗娜",
+                "party": "統促黨",
+                "ticket": 683,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "44",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "鄭錫懋",
+                "party": "台灣雙語無法黨",
+                "ticket": 4257,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "鄭俊雄",
+                "party": "國民黨",
+                "ticket": 83214,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳素月",
+                "party": "民進黨",
+                "ticket": 97608,
+                "winner": "*",
+                "baname": "",
+                "baurl": "ChenSuYueh",
+                "balink": "https://linktr.ee/yobage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 4,
+                "candName": "蔡念諶",
+                "party": "中華文化共和黨",
+                "ticket": 2583,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "10",
+        "cityName": "南投縣",
+        "areas": [
+          {
+            "areaNo": "45",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "馬文君",
+                "party": "國民黨",
+                "ticket": 68890,
+                "winner": "*",
+                "baname": "all罷馬",
+                "baurl": "MaWenChun",
+                "balink": "https://lihistatus.com/MEGL4",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "許文忠",
+                "party": "勞動黨",
+                "ticket": 3577,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "蔡銘軒",
+                "party": "民進黨",
+                "ticket": 50886,
+                "winner": "",
+                "baname": "",
+                "baurl": "TSAIMINGHSUAN",
+                "balink": "",
+                "work": "議員",
+                "status": "二階審查中"
+              },
+              {
+                "candNo": 4,
+                "candName": "李圓恩",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 3035,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "林金潭",
+                "party": "無",
+                "ticket": 3373,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "46",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "陳癸佑",
+                "party": "無",
+                "ticket": 4023,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "蔡培慧",
+                "party": "民進黨",
+                "ticket": 66551,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "游 顥",
+                "party": "國民黨",
+                "ticket": 70012,
+                "winner": "*",
+                "baname": "去油除垢",
+                "baurl": "YUHAO",
+                "balink": "https://linktr.ee/toueryouout",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "46",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "陳玉鈴",
+                "party": "民進黨",
+                "ticket": 4023,
+                "winner": "",
+                "baname": "",
+                "baurl": "CHENYULING",
+                "balink": "",
+                "work": "議員",
+                "status": "二階審查中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "11",
+        "cityName": "雲林縣",
+        "areas": [
+          {
+            "areaNo": "47",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "郭炳宏",
+                "party": "統促黨",
+                "ticket": 445,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "吳炳輝",
+                "party": "無",
+                "ticket": 1470,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "蘇治芬",
+                "party": "民進黨",
+                "ticket": 81707,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "李昭儀",
+                "party": "台灣革命黨",
+                "ticket": 3072,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "丁學忠",
+                "party": "國民黨",
+                "ticket": 84736,
+                "winner": "*",
+                "baname": "雲林拔釘",
+                "baurl": "TINGHsuehChung",
+                "balink": "https://linktr.ee/badingact",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 6,
+                "candName": "陳俊龍",
+                "party": "無",
+                "ticket": 5965,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "48",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "劉建國",
+                "party": "民進黨",
+                "ticket": 115376,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LiuChienKuo",
+                "balink": "https://linktr.ee/liubage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 2,
+                "candName": "邱良閱",
+                "party": "國民黨",
+                "ticket": 78596,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "12",
+        "cityName": "嘉義縣",
+        "areas": [
+          {
+            "areaNo": "49",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "詹琬蓁",
+                "party": "國民黨",
+                "ticket": 54097,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "蔡易餘",
+                "party": "民進黨",
+                "ticket": 78551,
+                "winner": "*",
+                "baname": "罷免蔡易餘",
+                "baurl": "TSAIYIYU",
+                "balink": "https://linktr.ee/xbage",
+                "status": "未送件"
+              }
+            ]
+          },
+          {
+            "areaNo": "50",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "廖昱婧",
+                "party": "無",
+                "ticket": 6601,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "簡銘傑",
+                "party": "制度救世島",
+                "ticket": 2499,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "林國慶",
+                "party": "無",
+                "ticket": 64778,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "黃一哲",
+                "party": "台灣維新",
+                "ticket": 1213,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "陳冠廷",
+                "party": "民進黨",
+                "ticket": 73598,
+                "winner": "*",
+                "baname": "罷免陳冠廷",
+                "baurl": "ChenKuanTing",
+                "balink": "https://linktr.ee/kowbage",
+                "status": "宣布取消"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "13",
+        "cityName": "嘉義市",
+        "areas": [
+          {
+            "areaNo": "51",
+            "areaName": "嘉義市",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "王美惠",
+                "party": "民進黨",
+                "ticket": 78069,
+                "winner": "*",
+                "baname": "愛嘉聯盟",
+                "baurl": "WangMeiHui",
+                "balink": "https://linktr.ee/mabage",
+                "status": "宣布取消"
+              },
+              {
+                "candNo": 2,
+                "candName": "簡明廉",
+                "party": "無",
+                "ticket": 1219,
+                "winner": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳玥妗",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 6232,
+                "winner": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "林智勲",
+                "party": "台灣雙語無法黨",
+                "ticket": 990,
+                "winner": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "張秀華",
+                "party": "國民黨",
+                "ticket": 66822,
+                "winner": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "蔡松益",
+                "party": "復康聯盟黨",
+                "ticket": 839,
+                "winner": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "14",
+        "cityName": "台南市",
+        "areas": [
+          {
+            "areaNo": "52",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "魏耀乾",
+                "party": "無",
+                "ticket": 8978,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "林芳竹",
+                "party": "統促黨",
+                "ticket": 1603,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "賴惠員",
+                "party": "民進黨",
+                "ticket": 96662,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LAIHUIYUAN",
+                "balink": "https://linktr.ee/wharbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 4,
+                "candName": "周宏昌",
+                "party": "國民黨",
+                "ticket": 49045,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "蔡承攸",
+                "party": "復康聯盟黨",
+                "ticket": 1305,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "侯陸太",
+                "party": "無",
+                "ticket": 2822,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "53",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "陳昆和",
+                "party": "無",
+                "ticket": 76614,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "郭國文",
+                "party": "民進黨",
+                "ticket": 97981,
+                "winner": "*",
+                "baname": "",
+                "baurl": "KuoKuoWen",
+                "balink": "https://linktr.ee/gobage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 3,
+                "candName": "詹秋嫻",
+                "party": "人民最大黨",
+                "ticket": 3775,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "54",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "姚正玉",
+                "party": "國民黨",
+                "ticket": 56348,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳亭妃",
+                "party": "民進黨",
+                "ticket": 132377,
+                "winner": "*",
+                "baname": "",
+                "baurl": "CHENTINGFEI",
+                "balink": "https://linktr.ee/farbage",
+                "status": "未送件"
+              }
+            ]
+          },
+          {
+            "areaNo": "55",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "劉清田",
+                "party": "司法改革黨",
+                "ticket": 10082,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "林宜瑾",
+                "party": "民進黨",
+                "ticket": 104688,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LINICHIN",
+                "balink": "https://linktr.ee/ginbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 3,
+                "candName": "李全教",
+                "party": "無",
+                "ticket": 67357,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "56",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "蕭燐洪",
+                "party": "台灣雙語無法黨",
+                "ticket": 38695,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "林俊憲",
+                "party": "民進黨",
+                "ticket": 126248,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LinChunHsien",
+                "balink": "https://linktr.ee/sharbage",
+                "status": "二階連署中"
+              }
+            ]
+          },
+          {
+            "areaNo": "57",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "王定宇",
+                "party": "民進黨",
+                "ticket": 89235,
+                "winner": "*",
+                "baname": "退租罷王",
+                "baurl": "WANGTINGYU",
+                "balink": "https://linktr.ee/warbage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 2,
+                "candName": "陳永和",
+                "party": "無",
+                "ticket": 36985,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳以信",
+                "party": "國民黨",
+                "ticket": 64018,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "15",
+        "cityName": "高雄市",
+        "areas": [
+          {
+            "areaNo": "58",
+            "areaName": "第1選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林義迪",
+                "party": "無",
+                "ticket": 42219,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "曾尹儷",
+                "party": "民眾黨",
+                "ticket": 22169,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "劉承智",
+                "party": "人民最大黨",
+                "ticket": 1596,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "邱議瑩",
+                "party": "民進黨",
+                "ticket": 79567,
+                "winner": "*",
+                "baname": "",
+                "baurl": "ChiuYiYing",
+                "balink": "https://linktr.ee/iibage",
+                "status": "未送件"
+              }
+            ]
+          },
+          {
+            "areaNo": "59",
+            "areaName": "第2選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "曹桓榮",
+                "party": "國民黨",
+                "ticket": 68168,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "邱志偉",
+                "party": "民進黨",
+                "ticket": 117992,
+                "winner": "*",
+                "baname": "",
+                "baurl": "CHIUCHIHWEI",
+                "balink": "https://linktr.ee/chubage",
+                "status": "未送件"
+              }
+            ]
+          },
+          {
+            "areaNo": "60",
+            "areaName": "第3選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "郭 璽",
+                "party": "台灣麻將最大黨",
+                "ticket": 7147,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳銓霖",
+                "party": "無",
+                "ticket": 2549,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "李眉蓁",
+                "party": "國民黨",
+                "ticket": 101513,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "李柏毅",
+                "party": "民進黨",
+                "ticket": 108184,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LeePoYi",
+                "balink": "https://linktr.ee/libobage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 5,
+                "candName": "張正達",
+                "party": "無",
+                "ticket": 1121,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "61",
+            "areaName": "第4選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林岱樺",
+                "party": "民進黨",
+                "ticket": 121001,
+                "winner": "*",
+                "baname": "",
+                "baurl": "DaihuaLin",
+                "balink": "https://linktr.ee/daibage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 2,
+                "candName": "陳若翠",
+                "party": "國民黨",
+                "ticket": 64261,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "62",
+            "areaName": "第5選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "楊椒喬",
+                "party": "無",
+                "ticket": 3964,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "李昆澤",
+                "party": "民進黨",
+                "ticket": 108735,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LeeKunTse",
+                "balink": "",
+                "status": "未送件"
+              },
+              {
+                "candNo": 3,
+                "candName": "張芳愉",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 12264,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "黃柏霖",
+                "party": "國民黨",
+                "ticket": 90046,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "63",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "郭倍宏",
+                "party": "喜樂島聯盟",
+                "ticket": 15433,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "黃 捷",
+                "party": "民進黨",
+                "ticket": 113670,
+                "winner": "*",
+                "baname": "高雄雙罷劫",
+                "baurl": "HuangJie",
+                "balink": "https://linktr.ee/Hjiebage",
+                "status": "一階補件中"
+              },
+              {
+                "candNo": 3,
+                "candName": "陳美雅",
+                "party": "國民黨",
+                "ticket": 93750,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "64",
+            "areaName": "第7選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "洪啟修",
+                "party": "無",
+                "ticket": 7978,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "王和平統一",
+                "party": "司法改革黨",
+                "ticket": 1141,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "鍾易仲",
+                "party": "國民黨",
+                "ticket": 89355,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "許智傑",
+                "party": "民進黨",
+                "ticket": 109484,
+                "winner": "*",
+                "baname": "高雄雙罷劫",
+                "baurl": "HSUCHIHCHIEH",
+                "balink": "https://linktr.ee/Hjiebage",
+                "status": "一階補件中"
+              }
+            ]
+          },
+          {
+            "areaNo": "65",
+            "areaName": "第6選區",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "李政憲",
+                "party": "司法改革黨",
+                "ticket": 3087,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "李明璇",
+                "party": "國民黨",
+                "ticket": 82602,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "賴瑞隆",
+                "party": "民進黨",
+                "ticket": 121064,
+                "winner": "*",
+                "baname": "",
+                "baurl": "LaiJuiLung",
+                "balink": "https://linktr.ee/lairybage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 4,
+                "candName": "湛秀英",
+                "party": "勞動黨",
+                "ticket": 2876,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "16",
+        "cityName": "屏東縣",
+        "areas": [
+          {
+            "areaNo": "66",
+            "areaName": "屏東一",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "曾鈺庭",
+                "party": "無",
+                "ticket": 1158,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "鍾佳濱",
+                "party": "民進黨",
+                "ticket": 108723,
+                "winner": "*",
+                "baname": "",
+                "baurl": "CHIAPINCHUNG",
+                "balink": "https://linktr.ee/garrbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 3,
+                "candName": "蔣月惠",
+                "party": "無",
+                "ticket": 25270,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "張庭源",
+                "party": "台灣維新",
+                "ticket": 496,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "李孟翰",
+                "party": "統促黨",
+                "ticket": 464,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "黃明賢",
+                "party": "國民黨",
+                "ticket": 88518,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          },
+          {
+            "areaNo": "67",
+            "areaName": "屏東二",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "吳媚宮",
+                "party": "中華聯合黨",
+                "ticket": 4139,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "何秋葺",
+                "party": "人民最大黨",
+                "ticket": 8845,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "徐富癸",
+                "party": "民進黨",
+                "ticket": 108923,
+                "winner": "*",
+                "baname": "",
+                "baurl": "HSUFUKUEI",
+                "balink": "https://linktr.ee/guarbage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 4,
+                "candName": "蘇孟淳",
+                "party": "無",
+                "ticket": 82147,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "17",
+        "cityName": "宜蘭縣",
+        "areas": [
+          {
+            "areaNo": "68",
+            "areaName": "宜蘭縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "陳俊宇",
+                "party": "民進黨",
+                "ticket": 107308,
+                "winner": "*",
+                "baname": "滿城封「宇」",
+                "baurl": "CHUNYUCHEN",
+                "balink": "https://linktr.ee/yarbage",
+                "status": "一階補件中"
+              },
+              {
+                "candNo": 2,
+                "candName": "林錦坤",
+                "party": "無",
+                "ticket": 1754,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "邱介勲",
+                "party": "制度救世島",
+                "ticket": 647,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳琬惠",
+                "party": "民眾黨",
+                "ticket": 53499,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "林意評",
+                "party": "台灣基進黨",
+                "ticket": 6201,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "黃琤婷",
+                "party": "國民黨",
+                "ticket": 86120,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "18",
+        "cityName": "花蓮縣",
+        "areas": [
+          {
+            "areaNo": "69",
+            "areaName": "花蓮縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "許願神",
+                "party": "無",
+                "ticket": 6493,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "張美慧",
+                "party": "民進黨",
+                "ticket": 51732,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "傅崐萁",
+                "party": "國民黨",
+                "ticket": 68786,
+                "winner": "*",
+                "baname": "微光花蓮 拔傅行動",
+                "baurl": "FUKUNCHI",
+                "balink": "https://www.facebook.com/profile.php?id=61559077240907",
+                "status": "二階審查中"
+              },
+              {
+                "candNo": 4,
+                "candName": "周玉梅",
+                "party": "制度救世島",
+                "ticket": 879,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "19",
+        "cityName": "台東縣",
+        "areas": [
+          {
+            "areaNo": "70",
+            "areaName": "台東縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "賴坤成",
+                "party": "民進黨",
+                "ticket": 23420,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "黃婉茹",
+                "party": "小民參政歐巴桑聯盟",
+                "ticket": 1428,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "許瑞貴",
+                "party": "無",
+                "ticket": 4522,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳長宏",
+                "party": "無",
+                "ticket": 211,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "黃建賓",
+                "party": "國民黨",
+                "ticket": 25778,
+                "winner": "*",
+                "baname": "台東挫賓行動",
+                "baurl": "HuangChienPin",
+                "balink": "https://www.facebook.com/profile.php?id=61571928863961",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 6,
+                "candName": "劉櫂豪",
+                "party": "無",
+                "ticket": 18744,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "20",
+        "cityName": "澎湖縣",
+        "areas": [
+          {
+            "areaNo": "71",
+            "areaName": "澎湖縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "楊 曜",
+                "party": "民進黨",
+                "ticket": 24669,
+                "winner": "*",
+                "baname": "楊 曜",
+                "baurl": "YangYao",
+                "balink": "https://linktr.ee/yaobage",
+                "status": "未送件"
+              },
+              {
+                "candNo": 2,
+                "candName": "吳政杰",
+                "party": "國民黨",
+                "ticket": 20226,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳慧娟",
+                "party": "無",
+                "ticket": 3525,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "21",
+        "cityName": "金門縣",
+        "areas": [
+          {
+            "areaNo": "72",
+            "areaName": "金門縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "洪和成",
+                "party": "無",
+                "ticket": 2168,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳玉珍",
+                "party": "國民黨",
+                "ticket": 28846,
+                "winner": "*",
+                "baname": "珍重再見",
+                "baurl": "ChenYuJen",
+                "balink": "https://www.threads.net/@tankweareback",
+                "status": "未送件"
+              },
+              {
+                "candNo": 3,
+                "candName": "尚文凱",
+                "party": "民眾黨",
+                "ticket": 13177,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "22",
+        "cityName": "連江縣",
+        "areas": [
+          {
+            "areaNo": "73",
+            "areaName": "連江縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "李 問",
+                "party": "民進黨",
+                "ticket": 1382,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "曹爾凱",
+                "party": "民眾黨",
+                "ticket": 1374,
+                "winner": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "陳雪生",
+                "party": "國民黨",
+                "ticket": 3118,
+                "winner": "*",
+                "baname": "馬祖剷雪大隊",
+                "baurl": "CHENHSUENSHENG",
+                "balink": "https://www.threads.net/@saynotosnow2025",
+                "status": "未送件"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "23",
+        "cityName": "平地原住民",
+        "areas": [
+          {
+            "areaNo": "74",
+            "areaName": "平地原住民",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "高美珠",
+                "party": "無",
+                "ticket": 6928,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "陳 瑩",
+                "party": "民進黨",
+                "ticket": 27431,
+                "winner": "*",
+                "ba": "",
+                "baname": "歡瑩下台",
+                "baurl": "ChenYing",
+                "balink": "https://linktr.ee/yibage",
+                "status": "二階連署中"
+              },
+              {
+                "candNo": 3,
+                "candName": "陳國榮",
+                "party": "台灣維新",
+                "ticket": 1055,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "陳政宗",
+                "party": "無",
+                "ticket": 9823,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "忠仁．達祿斯",
+                "party": "無",
+                "ticket": 5148,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "吳建智咖啡哥",
+                "party": "無",
+                "ticket": 2486,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "黃 仁",
+                "party": "國民黨",
+                "ticket": 20087,
+                "winner": "*",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": "",
+                "status": "未送件"
+              },
+              {
+                "candNo": 8,
+                "candName": "米甘幹．理佛克",
+                "party": "新黨",
+                "ticket": 863,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 9,
+                "candName": "鄭天財",
+                "party": "國民黨",
+                "ticket": 45242,
+                "winner": "*",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": "",
+                "status": "未送件"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "24",
+        "cityName": "山地原住民",
+        "areas": [
+          {
+            "areaNo": "75",
+            "areaName": "山地原住民",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林世偉",
+                "party": "無",
+                "ticket": 6331,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "李我要單列族名我的布農族名字是Savungaz Valincinan",
+                "party": "無",
+                "ticket": 6840,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "盧縣一",
+                "party": "國民黨",
+                "ticket": 22284,
+                "winner": "*",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "林 果",
+                "party": "無",
+                "ticket": 230,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "張子孝",
+                "party": "無",
+                "ticket": 11726,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "胡黃廣文",
+                "party": "民眾黨",
+                "ticket": 6143,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "高畹芯",
+                "party": "司法改革黨",
+                "ticket": 351,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 8,
+                "candName": "高金素梅",
+                "party": "無",
+                "ticket": 37131,
+                "winner": "*",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": "",
+                "status": "未送件"
+              },
+              {
+                "candNo": 9,
+                "candName": "孔文吉",
+                "party": "國民黨",
+                "ticket": 21304,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 10,
+                "candName": "伍麗華",
+                "party": "民進黨",
+                "ticket": 31874,
+                "winner": "*",
+                "ba": "",
+                "baname": "刪伍成群",
+                "baurl": "WuLiHua",
+                "balink": "https://linktr.ee/ubage",
+                "status": "二階連署中"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cityNo": "25",
+        "cityName": "屏東縣",
+        "areas": [
+          {
+            "areaNo": "66",
+            "areaName": "屏東縣",
+            "tickets": [
+              {
+                "candNo": 1,
+                "candName": "林世偉",
+                "party": "無",
+                "ticket": 6331,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 2,
+                "candName": "李我要單列族名我的布農族名字是Savungaz Valincinan",
+                "party": "無",
+                "ticket": 6840,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 3,
+                "candName": "盧縣一",
+                "party": "國民黨",
+                "ticket": 22284,
+                "winner": "*",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 4,
+                "candName": "林 果",
+                "party": "無",
+                "ticket": 230,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 5,
+                "candName": "張子孝",
+                "party": "無",
+                "ticket": 11726,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 6,
+                "candName": "胡黃廣文",
+                "party": "民眾黨",
+                "ticket": 6143,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 7,
+                "candName": "高畹芯",
+                "party": "司法改革黨",
+                "ticket": 351,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 8,
+                "candName": "高金素梅",
+                "party": "無",
+                "ticket": 37131,
+                "winner": "*",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": "",
+                "status": "未送件"
+              },
+              {
+                "candNo": 9,
+                "candName": "孔文吉",
+                "party": "國民黨",
+                "ticket": 21304,
+                "winner": "",
+                "ba": "",
+                "baname": "",
+                "baurl": "",
+                "balink": ""
+              },
+              {
+                "candNo": 10,
+                "candName": "伍麗華",
+                "party": "民進黨",
+                "ticket": 31874,
+                "winner": "*",
+                "ba": "",
+                "baname": "刪伍成群",
+                "baurl": "WuLiHua",
+                "balink": "https://linktr.ee/ubage",
+                "status": "二階連署中"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

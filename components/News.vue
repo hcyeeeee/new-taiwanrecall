@@ -1,18 +1,51 @@
-/* eslint-disable no-undef */
+<script setup>
+import { ref, onMounted, onBeforeUnmount } from 'vue'
+
+const news = ref([])
+const loading = ref(true)
+const lastUpdated = ref(null)
+let intervalId = null
+
+const fetchSheetData = async () => {
+  try {
+    const res = await $fetch('https://opensheet.elk.sh/1Zieq9rX5SpDe8K2dIbMOPIjY_7uQ0ilAcUIEr-iiGMA/工作表1')
+    news.value = res
+    lastUpdated.value = new Date().toLocaleString()
+  } catch (e) {
+    console.error('❌ 無法抓取 Google Sheet 資料', e)
+  } finally {
+    loading.value = false
+  }
+}
+
+onMounted(() => {
+  fetchSheetData()
+
+  // ✅ 每 10 分鐘更新一次
+  intervalId = setInterval(fetchSheetData, 10 * 60 * 1000)
+})
+
+onBeforeUnmount(() => {
+  if (intervalId) clearInterval(intervalId)
+})
+</script>
+
 <template>
+
   <div class="layout" id="news" data-aos="fade-up">
     <div class="titleout">
       <h2 class="title">罷免相關新聞</h2>
     </div>
-    <div class="layout_grid">
+    <div v-if="loading"></div>
+    <div v-else class="layout_grid">
       <div class="layout_grid_news" v-for="item in news" :key="item.ID">
         <a :href="'https://www.ftvnews.com.tw/news/detail/' + item.ID" target="_blank">
           <div class="grid_cover">
-            <img :src="item.Image" :alt="item.Title" />
+            <img :src="item['圖片']" v-if="item['圖片']" />
           </div>
           <div class="grid_info">
-            <h3>{{ item.Title }}</h3>
-            <p>{{ item.CreateDate }}</p>
+            <h3>{{ item['標題'] }}</h3>
+            <p>{{ item['日期'] }}</p>
           </div>
         </a>
       </div>
@@ -20,37 +53,6 @@
 
   </div>
 </template>
-<script setup>
-import { ref, onMounted } from 'vue'
-
-const news = ref([])
-
-const fetchNews = async () => {
-  try {
-    const response = await fetch(
-      'https://ftvnews-api2.azurewebsites.net/API/FtvGetNewsWeb.aspx?Cate=罷免&Page=1&sp=8',
-      {
-        headers: {
-          TokenKey: '1QAZ0OKM2WSX9IJN3EDC8UHBftv8859'
-        }
-      }
-    )
-    const res = await response.json()
-    news.value = res.ITEM || []
-    console.log('Fetched news:', news.value)
-  } catch (error) {
-    console.error('❌ 抓取失敗:', error)
-  }
-}
-
-onMounted(() => {
-  fetchNews()
-  setInterval(fetchNews, 600000)
-})
-</script>
-
-
-
 
 <style lang="scss" scoped>
 @mixin phone {

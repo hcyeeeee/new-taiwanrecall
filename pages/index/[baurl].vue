@@ -7,17 +7,16 @@ const data = ref([]);
 const isMobile = ref(true);
 const activeTab = ref(0);
 const { data2, error, refresh } = useAsyncData("dabaman", () =>
-  $fetch("https://www.ftvnews.com.tw/topics/taiwanrecall/dabaman.json?V=3")
+  $fetch("https://www.ftvnews.com.tw/topics/taiwanrecall/dabaman.json?V=2")
 );
 const fetchData = async () => {
   try {
     const response = await fetch(
       //'https://sheets.googleapis.com/v4/spreadsheets/1vyoO850W6eMb1OGqDZStqF0O7DreearKz2rTylJzTR0/values/罷免團體相關資料?alt=json&key=AIzaSyDEY0QH70TcZ8sMC6UXTtfZBvE7we-kyt8'
-      'https://www.ftvnews.com.tw/topics/dabaman/google.json?v=5'
+      'https://www.ftvnews.com.tw/topics/dabaman/google.json?v=6'
     );
     const json = await response.json();
     data.value = json.values.slice(5);
-    console.log("Fetched data:", data.value); // 輸出資料查看
   } catch (error) {
     console.error("資料讀取失敗", error);
   }
@@ -121,7 +120,8 @@ const changeStyle = () => {
                       <div class="profile_layout_right">
                         <h3> 被罷免人：{{ row[5] }}</h3>
                         <h3> 選區：{{ row[3] }}</h3>
-                        <h3> <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[0] + '.png'"></h3>
+                        <h3> <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[0] + '.png?v=1'">
+                        </h3>
                         <div>
                           <div class="number_layout">
                             <div class="number">
@@ -131,10 +131,7 @@ const changeStyle = () => {
                           </div>
                         </div>
                       </div>
-
                     </div>
-
-
                   </div>
                 </div>
                 <div class="layout_candidatedata_down">
@@ -148,11 +145,9 @@ const changeStyle = () => {
                     <span>※最新罷免資訊以罷免團體官方公告為</span>
                   </div>
                   <div class="layout_candidatedata_down_border2">
-                    <div class="layout_candidatedata_down_border2_up">
-
+                    <div class="layout_candidatedata_down_border2_up">\
                       <div>
                         <img class="profile" :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/無資訊.jpg'">
-                        <!-- <img class="profile" :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/暫無圖片.jpg'"> -->
                       </div>
                       <h2 v-if="row[17]"> 領銜人： {{ row[17] }} </h2>
                       <h2 v-else> 領銜人：暫無資訊 </h2>
@@ -165,16 +160,12 @@ const changeStyle = () => {
                     </div>
                   </div>
                 </div>
-
                 <div class="buttonall">
                   <div class="button1"><a :href="row[15]" target="_blank">前往罷免官方網站</a></div>
                   <div class="button2">分享給好友 <i class="fa-solid fa-share"></i></div>
                   <nuxt-link to="/" class="button1"> ⬅ 回罷免清單表</nuxt-link>
                 </div>
               </div>
-            </div>
-            <div>
-
             </div>
           </div>
         </div>
@@ -536,12 +527,12 @@ h2 {
   margin: auto;
 
   &::before {
-    content: url("../assets/textbg2.png");
+    content: url("/assets/textbg4.png");
     ;
   }
 
   &::after {
-    content: url("../assets/textbg2.png");
+    content: url("/assets/textbg4.png");
     ;
   }
 
@@ -560,5 +551,10 @@ h2 {
   }
 
 
+}
+
+
+.title {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
 }
 </style>

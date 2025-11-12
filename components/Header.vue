@@ -19,7 +19,7 @@
       <div>
         <NuxtLink class="linkicon" to="/">回首頁</NuxtLink>
         <p>|</p>
-        <NuxtLink class="linkicon" to="/list">全台罷免清單</NuxtLink>
+        <NuxtLink class="linkicon" to="/list">罷免清單</NuxtLink>
         <p>|</p>
         <NuxtLink class="linkicon" to="/QA">懶人包</NuxtLink>
       </div>
@@ -152,6 +152,7 @@ const linkhome = async () => {
   }
 
   &::before {
+
     content: url('../assets/vote.png');
   }
 }

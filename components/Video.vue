@@ -7,45 +7,43 @@
     <br>
     <div class="videoboxout">
       <div class="videobox">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/lodJVMEPnE0?si=6ldq7kJtu7xQ1Lwo"
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/yW4Y_FZBfSE?si=fVAUAw5CG5MyAQ5p"
           title="YouTube video player" frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
       <div class="videobox">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/9ZZLcrdNgf4?si=9K4ffCpMe9wxTNAq"
-          title="YouTube video player" frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <div class="videobox">
-
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/UJI0EjLT5Ew?si=f--OZ5FzDnNGJqk5"
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/KxfrvhIX-Qg?si=zUsJJZRvpgnNWp4s"
           title="YouTube video player" frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
 
       <div class="videobox">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/-a8PSJXV-_Q?si=pIZvjpuxPrXmANww"
-          title="YouTube video player" frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <div class="videobox">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/P_iyNvDcoqY?si=uY19ESp8OOYzhNpD"
-          title="YouTube video player" frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <div class="videobox">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/IqnpCSxz8AQ?si=VaPCigYgvhSvSAuO"
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/6aqQOUs4sV4?si=5Pv8uDxZXAHnHKO7"
           title="YouTube video player" frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
 
-
+      <div class="videobox">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/RR7o7bi4UpE?si=qIeOx7TMHPz1lfL9"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="videobox">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/TLqFgmpsMSk?si=n7ApqcD8tVM8Ja9q"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="videobox">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/qMtm3Zw9nkM?si=01Mm6yauWkPBEaVb"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
     </div>
   </div>
 </template>

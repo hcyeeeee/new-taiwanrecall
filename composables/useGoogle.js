@@ -15,7 +15,6 @@ export function useFetchData(url) {
 
       const json = await response.json();
       data.value = json.values ? json.values.slice(5) : [];
-      console.log("Fetched data:", data.value);
     } catch (err) {
       console.error("資料讀取失敗", err);
       error.value = err.message;

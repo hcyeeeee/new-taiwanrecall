@@ -2,10 +2,11 @@
 import { ref, computed } from "vue";
 import { useAsyncData } from "#app";
 import { useRouter } from "vue-router";
+let timeIntervalId = null;
+const currentTime = ref('');
+const getTimestamp = () => Math.floor(Date.now() / (1000 * 60));
 const { data, error } = useAsyncData("dabaman", () =>
-  $fetch("https://www.ftvnews.com.tw/topics/taiwanrecall/dabaman.json?v=12")
-  //$fetch("http://localhost:3004/topics/taiwanrecall/dabaman.json")
-
+  $fetch("https://www.ftvnews.com.tw/topics/taiwanrecall/dabaman.json?v=3")
 );
 if (error.value) {
   console.error("Error fetching data:", error.value);
@@ -60,13 +61,11 @@ const goBack = () => {
 
 const router = useRouter();
 const goToCandidatePage = (baurl) => {
-
   if (baurl) {
     router.push(`/list/${encodeURIComponent(baurl)}`);
 
   }
 };
-
 
 const restrictedCities = ["嘉義市", "嘉義縣", "澎湖縣", "屏東縣", "金門縣", "連江縣"];
 
@@ -74,17 +73,64 @@ const isRestrictedCity = (cityName) => {
   return restrictedCities.includes(cityName);
 };
 
+const iframeSrc = ref('https://www.canva.com/design/DAGqgEYcxYw/HtY3n0vtQrigFiXk0go_FQ/view?embed')
+const iframeRef = ref(null)
+
+
+
 </script>
 
 <template>
   <div class="all">
+
+
+    <!-- 投票總覽end（方形） -->
+    <!-- <votedate /> -->
+    <!-- canva iframe embaded -->
     <div>
-      <div class="videobox">
-        <iframe src="https://e.infogram.com/29f7990a-a8d4-49d8-96bc-a42d57a8e602?src=embed" title="罷免首頁數字" width="1000"
-          height="1000" scrolling="no" frameborder="0" style="border:none;" allowfullscreen="allowfullscreen"></iframe>
+      <div class="titleout">
+        <h2 class="title">罷免投票結果</h2>
+      </div>
+
+    </div>
+    <!-- canva iframe embaded end -->
+    <div class="iframe_layout">
+      <div style="position: relative; width: 100%; height: 0; padding-top: 100.0000%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+        <iframe ref="iframeRef" loading="lazy"
+          style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+          :src="iframeSrc" allowfullscreen allow="fullscreen">
+        </iframe>
+      </div>
+      <div style="position: relative;margin: auto; width: 100%; height: 0; padding-top: 100.0000%;
+ padding-bottom: 0;  margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ will-change: transform;">
+
+        <iframe loading="lazy"
+          style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+          src="https://www.canva.com/design/DAGpd5ZO69Q/NCuRjrkNvu2doU6dh5--6A/view?embed"
+          allowfullscreen="allowfullscreen" allow="fullscreen">
+        </iframe>
       </div>
     </div>
-    <div class="titleout">
+
+    <!-- 罷免投票日 -->
+    <voteresult />
+    <!-- 罷免投票日end -->
+
+    <div class=" titleout">
+      <h2 class="title">8/23 罷免開票區</h2>
+    </div>
+    <div class="timerlayout">
+      <span class="fake"></span>
+      <span>*計票結果以中選會公告為準<br>同意票過罷免門檻且大於不同意票者，罷免案即通過(通過門檻者底色變黃色)</span>
+      <span class="timer">{{ currentTime }}</span>
+    </div>
+    <!-- 投票總覽（方形） -->
+    <votelist2 />
+    <!-- 全台各地罷免活動列表 -->
+    <div class=" titleout">
       <h2 class="title">全台各地罷免活動列表</h2>
     </div>
     <br>
@@ -156,20 +202,34 @@ const isRestrictedCity = (cityName) => {
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </div>
     <br>
+    <!-- 全台各地罷免活動列表end -->
+    <!-- 罷免懶人包 -->
     <div class="titleout">
       <h2 class="title">罷免懶人包</h2>
     </div>
     <div>
       <NuxtLink to="/QA" class="QAzone">
-        <img class="QAimg" src="https://www.ftvnews.com.tw/topics/taiwanrecall/img/QA/1.png">
-        <img class="QAimg" src="https://www.ftvnews.com.tw/topics/taiwanrecall/img/QA/8.png">
+        <img class="QAimg" src="https://www.ftvnews.com.tw/topics/taiwanrecall/img/QA/QA2.png">
+        <div style="position: relative; width: 100%; height: 0; padding-top: 125.0000%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16);  overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+          <iframe loading="lazy"
+            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+            src="https://www.canva.com/design/DAGutgBuF0E/I2Alm8AyDokkhc36sx6Pbg/view?embed"
+            allowfullscreen="allowfullscreen" allow="fullscreen">
+          </iframe>
+        </div>
       </NuxtLink>
+
+
     </div>
+    <!-- 罷免懶人包end -->
+    <News />
+    <Footer />
   </div>
 </template>
 
@@ -193,13 +253,118 @@ const isRestrictedCity = (cityName) => {
   }
 }
 
+span {
+
+  line-height: 150%;
+  font-size: .8rem;
+
+
+
+  @include pad {
+    font-size: 1.1rem;
+  }
+}
+
+.votedate_layout {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  width: 95%;
+  margin: auto;
+  margin-bottom: 6rem;
+
+  .votedate_layout_item {
+    width: 200px;
+  }
+
+  .votedate_layout_top {
+
+    background: FFDDBE;
+    background: linear-gradient(0deg, #ffddbe 0%, rgba(255, 221, 190, 1) 68%, transparent 68%);
+    position: relative;
+
+
+    img {
+      width: 200px;
+    }
+
+
+    .time {
+      background: orange;
+      position: absolute;
+      bottom: 0rem;
+      right: 0;
+      font-size: 1.5rem;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+    }
+  }
+
+  .votedate_layout_bottom {
+    background: #ffddbe;
+    border: 5px solid orange;
+    border-radius: 0 0 10px 10px;
+    display: flex;
+    flex-direction: column;
+
+
+    .party {
+      width: 30px;
+      display: flex;
+    }
+
+    .name {
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      font-size: 1.5rem;
+      font-weight: 500;
+
+    }
+
+    .zone {
+      border-top: 1px solid black;
+      display: flex;
+      justify-content: end;
+      align-items: center;
+    }
+
+  }
+
+
+}
+
+
+
+.iframe_layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+  width: 95%;
+  margin: auto;
+
+  @include pad {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+.iframe_layout_full {
+  display: flex;
+
+
+  margin: auto;
+  max-width: 1500px;
+}
+
 
 .QAzone {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1rem;
   width: 95%;
-  margin: auto;
+  margin: 2rem auto;
 
   @include pad {
     display: grid;
@@ -209,8 +374,60 @@ const isRestrictedCity = (cityName) => {
 
   img {
     width: 100%;
+    box-shadow: 0 2px 8px 0 rgba(63, 69, 81, 0.16);
   }
 }
+
+.openbtn {
+  border: 2px solid #FFBA6C;
+  background: orange;
+  color: white;
+  font-size: 1.5rem;
+  padding: .3rem;
+  border-radius: 8px;
+  margin: 1rem auto;
+  width: 200px;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+
+  &:hover {
+    color: black;
+    background-color: #FFDDBE;
+    border: 5px solid #D9D9D9;
+  }
+}
+
+
+/* 收合樣式（灰色背景） */
+.collapsed {
+  color: white;
+  background-color: #DA8D00;
+  border: 5px solid #FFBA6C;
+
+  &::after {
+
+    content: url("../assets/angle-open.png");
+    margin-top: .5rem;
+    margin-left: .5rem;
+  }
+}
+
+/* 展開樣式（淡藍背景） */
+.expanded {
+
+
+  &::after {
+
+    content: url("../assets/angle-close.png");
+    margin-top: .5rem;
+    margin-left: .5rem;
+  }
+}
+
 
 .cityzone {
   display: grid;
@@ -380,9 +597,9 @@ const isRestrictedCity = (cityName) => {
     @include phone {
       padding: 1rem;
       max-height: none;
-      overflow-y: none;
+
       height: 480px;
-      overflow-y: none;
+      overflow-y: hidden;
     }
 
 
@@ -491,10 +708,16 @@ const isRestrictedCity = (cityName) => {
 
 
   span {
-    color: rgba(0, 0, 0, 0.5);
+    color: rgba(0, 0, 0, 0.6);
     margin: 1rem auto;
     width: fit-content;
-    display: flex;
+    text-align: center;
+    width: 80%;
+    margin: auto;
+
+    @include pad {
+      width: 90%;
+    }
   }
 
 
@@ -645,7 +868,7 @@ const isRestrictedCity = (cityName) => {
   align-items: center;
   width: fit-content;
   justify-content: center;
-  margin: auto;
+  margin: 1rem auto;
 
   &::before {
     content: url("/assets/textbg4.png");
@@ -794,5 +1017,37 @@ const isRestrictedCity = (cityName) => {
   box-shadow: rgba(62, 62, 62, 0.15) 1.95px 1.95px 2.6px !important;
   border-right: 8px solid #656565 !important;
   border-bottom: 8px solid #656565 !important;
+}
+
+.timerlayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 1rem auto 1rem;
+
+  @include pad {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+  }
+
+
+  .fake {
+    display: none;
+
+    @include pad {
+      display: grid;
+
+    }
+  }
+
+  .timer {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-top: .5rem;
+
+    @include pad {
+      display: grid;
+      margin-top: 1rem;
+    }
+  }
 }
 </style>

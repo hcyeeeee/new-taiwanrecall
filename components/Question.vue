@@ -4,6 +4,22 @@ import { ref, onMounted } from 'vue'
 // QA 資料
 const Question = [
    {
+      title: "【全台大罷免闖關三階！各團罷免進度到哪？】",
+      subtitle: ["2025年全台大罷免邁向第三階段，中選會已於6月20日公布成案名單與投票日期，一起來了解罷免最新進度"],
+      content: [
+         "➤三階有哪些注意事項？",
+         "➤哪些立委被罷免的可能性最高？專家如何評估？",
+         "➤此次大罷免，為何藍營多人被檢調搜查？被約談合法嗎？",
+         "➤各地選委會篩選標準為何？南投選委會的作法為何引發爭議？",
+         "➤遇到不法怎麼應對？",
+         "➤立委沒罷成功，就不能再提出罷免？所謂無敵星星到底是什麼？",
+
+         "●了解更多：",
+         '<a class="a" href="https://www.ftvnews.com.tw/news/detail/2025619W0773" target="_blank">1.【不斷更新】全台大罷免二階連署送件進度、罷免成案名單、三階投票法定門檻一次看</a>',
+         '<a class="a" href="https://www.ftvnews.com.tw/news/detail/2025620W0485" target="_blank">2.全台大罷免出現哪些爭議？偽造連署、選委會查筆跡？打壓志工？</a>',],
+      imgs: ["QA2", "QA3", "QA4", "QA5", "QA6", "QA7", "QA8", "QA9", "QA1",]
+   },
+   {
       title: "【大罷免時代｜全台大罷免懶人包】",
       subtitle: ["第二階段罷免連署有哪些注意事項？民眾如何維護法律權利及安全？民視新聞帶您了解："],
       content: [
@@ -30,7 +46,7 @@ const Question = [
          "➤【第二、三階段罷免門檻及時間軸】",
          "中選會審查所需時間為25日，以最早送件日期2/3為例，2/27即有審查結果出爐，而領銜人自收到通知之次日起十日內領取連署人名冊格式，即罷免團體最快可於三月初開始二階段連署，而依選罷法第80條規定，立委的連署天數為60日（縣議員為40天），即罷免團體最晚須於五月初或五月中之前（縣議員為四月中）送出二階連署書。",
          "➤【2025被罷免成功可能性排名】",
-         "排序公式為：（法定罷免門檻／當年對手最高得票數）% 目的在簡單比較「需要多少％的對手票轉化為罷免票，才能達到罷免門檻」。如數字為80%，則為「只要80%的對手票轉化為罷免票，罷免即達門檻」之意。因此數字越低，罷免難度越高；數字越大，罷免難度越高。⚠️此排名僅供參考。",
+         "排序公式為：（法定罷免門檻／當年對手最高得票數）% 目的在簡單比較「需要多少％的對手票轉化為罷免票，才能達到罷免門檻」。如數字為80%，則為「只要80%的對手票轉化為罷免票，罷免即達門檻」之意。因此數字越小，罷免難度越低；數字越大，罷免難度越高。⚠️此排名僅供參考。",
          "➤【各政黨宣講與公民行動一覽】",
          "🟢民進黨舉辦八場「人民是頭家」政策宣講活動🟦國民黨舉辦「反惡罷．護民主」還錢於民政策說明會⬜民眾黨舉辦兩場「人民要當家」全民問政宣講🕊️公民團體聲援罷免活動遍地開花", "➤歡迎搭配圖片參考👀"],
       imgs: ["8", "9", "10", "11", "12", "13", "14", "15", "16", "17"]
@@ -56,7 +72,7 @@ onMounted(() => {
       Question.forEach((q, i) => {
          next(i)
       })
-   }, 8000) // 每5秒換一張
+   }, 10000) // 每5秒換一張
 })
 </script>
 
@@ -75,12 +91,14 @@ onMounted(() => {
                   <div class="carousel-container">
                      <div class="carousel-slide" :style="{ transform: `translateX(-${indexes[i] * 100}%)` }">
                         <div v-for="img in QA.imgs" :key="img" class="carousel-item">
-                           <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/QA/' + img + '.png?v=1'"
+                           <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/QA/' + img + '.png?v=2'"
                               :alt="'圖片' + img" />
                         </div>
                      </div>
                   </div>
-                  <button class="prev" @click="prev(i)"><</button>
+                  <button class="prev" @click="prev(i)">
+                     < </button>
+
                         <button class="next" @click="next(i)">></button>
                </div>
             </div>
@@ -93,7 +111,7 @@ onMounted(() => {
                <br />
 
                <div v-for="content in QA.content" :key="content">
-                  <h3>{{ content }}</h3>
+                  <h3 v-html="content"></h3>
                </div>
             </div>
          </div>
@@ -119,6 +137,9 @@ onMounted(() => {
       @content;
    }
 }
+
+
+
 
 h3 {
    line-height: 150%;
@@ -389,5 +410,9 @@ button.prev {
 
 button.next {
    right: 10px;
+}
+
+.a {
+   color: #5092e9 !important;
 }
 </style>

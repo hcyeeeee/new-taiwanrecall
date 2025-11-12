@@ -1,8 +1,9 @@
 <template>
   <div>
-
-    <QA222 />
-
+    <Question />
+    <Votelist />
+    <News />
+    <Footer />
   </div>
 </template>
 <style>

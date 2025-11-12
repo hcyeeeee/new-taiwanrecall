@@ -1,7 +1,7 @@
 //google資料
 <script setup>
 import { ref, onMounted, computed } from 'vue';
-import { useScreenSize } from "./composables/ScreenSize";
+
 const { isMobile } = useScreenSize();
 const data = ref([]);
 const activeTab = ref(0);
@@ -11,7 +11,7 @@ const fetchData = async () => {
   try {
     const response = await fetch(
       //'https://sheets.googleapis.com/v4/spreadsheets/1vyoO850W6eMb1OGqDZStqF0O7DreearKz2rTylJzTR0/values/罷免團體相關資料?alt=json&key=AIzaSyDEY0QH70TcZ8sMC6UXTtfZBvE7we-kyt8'
-      'https://www.ftvnews.com.tw/topics/dabaman/google.json?v=3'
+      'https://www.ftvnews.com.tw/topics/dabaman/google.json?v=111'
     );
     const json = await response.json();
     data.value = json.values.slice(5);
@@ -161,7 +161,7 @@ const goToCandidatePage = (baurl) => {
                       <div style="width: 70px;text-align: center; font-size: 13px;">罷免{{ row[5] }}</div>
                     </a>
                   </div>
-                  <div v-else class="cityitem" style="background: lightgray;" @click="goToCandidatePage(row[12])">
+                  <div v-else class="cityitem" style="background: lightgray;">
                     <div class="row-item ">
                       <div style="display: flex; justify-content: center; width: 80px;  text-align: center;"
                         :class="getStatusClass(row[0])">{{ row[0] }}</div>
@@ -190,6 +190,8 @@ const goToCandidatePage = (baurl) => {
       </div>
     </div>
   </div>
+  <News />
+  <Footer />
 </template>
 
 
@@ -315,7 +317,7 @@ const goToCandidatePage = (baurl) => {
   overflow-y: scroll;
   overflow-x: hidden;
   max-height: 150px;
-  border-radius: 20px;
+  // border-radius: 20px;
 
   @include pad {
     height: 300px;
@@ -456,12 +458,12 @@ const goToCandidatePage = (baurl) => {
   margin: auto;
 
   &::before {
-    content: url("../assets/textbg4.png");
+    content: url("/assets/textbg4.png");
     ;
   }
 
   &::after {
-    content: url("../assets/textbg4.png");
+    content: url("/assets/textbg4.png");
     ;
   }
 

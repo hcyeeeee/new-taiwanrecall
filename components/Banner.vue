@@ -1,7 +1,7 @@
 <template>
   <div>
     <div class="layout_inner">
-      <img srcset="../assets/banner.png" alt="USAbanner" />
+      <img srcset="../assets/banner.png" alt="罷免banner" />
     </div>
   </div>
 </template>

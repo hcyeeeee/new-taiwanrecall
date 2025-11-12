@@ -1,0 +1,106 @@
+{
+  "T1": {
+    "type": "01",
+    "typeName": "罷免",
+    "detail": [
+      {
+        "areaNo": "B20",
+        "areaName": "新北十一",
+        "tickets": [
+          {
+            "candName": "羅明才",
+            "agreeTks": 49990,
+            "disagreeTks": 96691,
+            "thresholdTks": 74913,
+            "adptVictor": "N"
+          }
+        ]
+      },
+      {
+        "areaNo": "B29",
+        "areaName": "新竹2",
+        "tickets": [
+          {
+            "candName": "林思銘",
+            "agreeTks": 33813,
+            "disagreeTks": 76239,
+            "thresholdTks": 59625,
+            "adptVictor": "N"
+          }
+        ]
+      },
+      {
+        "areaNo": "B34",
+        "areaName": "台中二",
+        "tickets": [
+          {
+            "candName": "顏寬恒",
+            "agreeTks": 54396,
+            "disagreeTks": 98809,
+            "thresholdTks": 76936,
+            "adptVictor": "N"
+          }
+        ]
+      },
+      {
+        "areaNo": "B35",
+        "areaName": "台中三",
+        "tickets": [
+          {
+            "candName": "楊瓊瓔",
+            "agreeTks": 43677,
+            "disagreeTks": 83511,
+            "thresholdTks": 65150,
+            "adptVictor": "N"
+          }
+        ]
+      },
+      {
+        "areaNo": "B40",
+        "areaName": "台中八",
+        "tickets": [
+          {
+            "candName": "江啟臣",
+            "agreeTks": 33977,
+            "disagreeTks": 69796,
+            "thresholdTks": 52213,
+            "adptVictor": "N"
+          }
+        ]
+      },
+      {
+        "areaNo": "B45",
+        "areaName": "南投一",
+        "tickets": [
+          {
+            "candName": "馬文君",
+            "agreeTks": 29914,
+            "disagreeTks": 59828,
+            "thresholdTks": 46039,
+            "adptVictor": "N"
+          }
+        ]
+      },
+      {
+        "areaNo": "B46",
+        "areaName": "南投二",
+        "tickets": [
+          {
+            "candName": "游顥",
+            "agreeTks": 33853,
+            "disagreeTks": 61443,
+            "thresholdTks": 48767,
+            "adptVictor": "N"
+          }
+        ]
+      }
+    ]
+  },
+  "T2": {
+    "type": "02",
+    "typeName": "公投",
+    "agreeTks": 4341432,
+    "disagreeTks": 1511693,
+    "adptVictor": "N"
+  }
+}

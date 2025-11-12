@@ -4,6 +4,9 @@ export default defineNuxtConfig({
   gtag: {
     id: 'G-TG5GXFRX62'
   },
+  build: {
+    transpile: ['vue-countup-v3'],
+  },
   generate: {
     routes: [
       '/list/CHUNYUCHEN',
@@ -110,11 +113,6 @@ export default defineNuxtConfig({
         }
       ], script: [
         {
-          id: "infogram_0_9d51da7f-afa0-43ef-8d96-c407c4b96433",
-          src: "https://e.infogram.com/js/dist/embed.js?yCD",
-          type: "text/javascript",
-        },
-        {
           src: "https://kit.fontawesome.com/745a06c6e1.js",
           crossorigin: "anonymous",
         },
@@ -126,13 +124,10 @@ export default defineNuxtConfig({
       GOOGLE_API_KEY: process.env.GOOGLE_API_KEY,
       SPREAD_SHEET_ID: process.env.SPREAD_SHEET_ID,
       appTitle: process.env.NUXT_PUBLIC_API_TITLE,
-      // apiBase: process.env.NUXT_PUBLIC_API_BASE,
-      // apiValue: process.env.NUXT_PUBLIC_API_VALUE,
       apiBase: process.env.NUXT_PUBLIC_API_BASE,
-      apiKeyName: process.env.NUXT_PUBLIC_API_KEY_NAME,
-      apiKeyValue: process.env.NUXT_PUBLIC_API_KEY_VALUE,
+      apiValue: process.env.NUXT_PUBLIC_API_VALUE
     },
-    // apiSecret: process.env.NUXT_API_KEY,
+    apiSecret: process.env.NUXT_API_KEY,
   },
   compatibilityDate: "2024-10-23",
 });

@@ -4,16 +4,20 @@ import { useRoute } from 'vue-router';
 const route = useRoute();
 const baurl = decodeURIComponent(route.params.baurl);
 const data = ref([]);
-const activeTab = ref(0);
+const activeTab = ref(0); // Google Sheets 資料
+const getTimestamp = () => Math.floor(Date.now() / (1000 * 60)); // 每分鐘變一次
+
+
+
 const fetchData = async () => {
   try {
+    const timestamp = getTimestamp();
     const response = await fetch(
       //'https://sheets.googleapis.com/v4/spreadsheets/1vyoO850W6eMb1OGqDZStqF0O7DreearKz2rTylJzTR0/values/罷免團體相關資料?alt=json&key=AIzaSyDEY0QH70TcZ8sMC6UXTtfZBvE7we-kyt8'
-      'https://www.ftvnews.com.tw/topics/dabaman/google.json?v=3'
+      `https://www.ftvnews.com.tw/topics/dabaman/google.json?v=21&t=${timestamp}`
     );
     const json = await response.json();
     data.value = json.values.slice(5);
-    console.log("Fetched data:", data.value); // 輸出資料查看
   } catch (error) {
     console.error("資料讀取失敗", error);
   }
@@ -30,8 +34,8 @@ const groupedData = computed(() => {
   if (!data.value.length) return {}; // 確保 data 已經有值
   const groups = {};
   data.value.forEach(row => {
-    const district = row[2];  // 改為「區」
-    const city = row[3];      // 改為「市」
+    const district = row[2];  // 「區」
+    const city = row[3];      // 「市」
 
     if (!groups[city]) {
       groups[city] = {}; // 讓市變成物件
@@ -98,9 +102,7 @@ const dateDiff = (fromDate, toDate) => {
 
 onMounted(() => {
   fetchData();
-  setInterval(() => {
-    fetchData();
-  }, 12000000);
+  setInterval(fetchData, 600000); //10分鐘一次
 });
 
 
@@ -116,18 +118,21 @@ const copyUrl = async () => {
 
 
 
-
 </script>
 
 <template>
   <div class="all">
+    <div class="timerlayout">
+      <span>*計票結果以中選會公告為準<br>同意票過罷免門檻且大於不同意票者，罷免案即通過(通過門檻者底色變黃色)</span>
+    </div>
+    <votelist />
     <div class="titleout">
       <h2 class="title">罷免進度及資訊</h2>
     </div>
     <div class="listdata ">
       <div v-for="(districts, city) in filteredData" :key="city">
         <div v-for="(rows, district) in districts" :key="district">
-          <div v-for="(row, rowIndex) in rows" :key="'row-' + rowIndex" v-show="row[12] == baurl" class="out">
+          <div v-for="(row, rowIndex) in rows" :key="'row-' + rowIndex" v-show="row[12] == baurl">
             <div class="layout_candidate">
               <div class="layout_candidatedata">
                 <div class="layout_candidatedata_up">
@@ -138,35 +143,20 @@ const copyUrl = async () => {
                     <div class="profile_layout">
                       <div class="profile">
                         <img v-if="row[9]"
-                          :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[5] + '.jpg?v=3'">
+                          :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[5] + '.jpg?v=31'">
                         <img v-else class="profile"
                           :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/無圖霸團.png'">
-                        <div v-if="row[28]">
-                          <span>
-                            <template v-if="dateDiff(formattedToday, row[28]) >= 0">
-                              <h2 class="time_stop">
-                                二階連署法定截止日{{ row[28] }}
+                        <div v-if="row[31]">
 
-                              </h2>
-                              <br>
-                              <div class="time_big">
-                                倒數<span style="color: red;">
-                                  <template v-if="dateDiff(formattedToday, row[28]) >= 0">
-                                    {{ dateDiff(formattedToday, row[28]) }}
-                                  </template>
-                                  <template v-else>
-                                    已截止
-                                  </template></span>天
-                              </div>
-                            </template>
-                            <template v-else>
-                              已截止
-                            </template>
-                            <br>
-                            <h2 class="time_stop" v-if="row[29] !== null">
-                              (罷團收件截止日{{ row[30] }})
-                            </h2>
-                          </span>
+                          <div class="time_stop " style=" font-size:2rem; font-weight: 500;">
+                            罷免投票日{{ row[31] }}
+                          </div>
+                        </div>
+                        <div class="progress-pic-style">
+                          <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[0] + '.png'">
+                          <h3>
+                            {{ row[0] }}
+                          </h3>
                         </div>
                       </div>
                       <div class=" profile_layout_right ">
@@ -175,56 +165,47 @@ const copyUrl = async () => {
                             <h3> 被罷免人：{{ row[5] }}</h3>
                             <h3 class="font-small"> 選區：{{ row[3] }}{{ row[4] }}</h3>
                             <h3 class="font-small" v-if="row[26]"> ({{ row[26] }})</h3>
-                            <h3>各階段罷免門檻（人數）</h3>
-                            <p class="font-small">提議人數1%：{{ row[23] }}｜二階連署數10％：{{ row[24] }}｜罷免案投票：{{ row[25] }}</p>
+
                           </div>
                         </div>
-                        <div class="number_layout ">
-                          <div class="number orange-bg ">
-                            <div class="margin1">一階連署遞交數：<span style="font-size: 28px;">{{ row[19] }}</span></div>
-                          </div>
-                          <div class="number orange-bg ">
-                            <div class="margin1">二階連署數：<span style="font-size: 28px;">{{ row[20]
-                                }}</span><br>
-                              <span v-if="row[21]" style="color: red;"> 收件進度
-                                <span style="font-size: 28px;color: red;">
-                                  {{ row[22] }}</span></span>
+                        <div class="number_layout orange-bg">
+                          <div class="number ">
+                            <h3 class="margin1">各階段罷免門檻（人數）</h3>
+
+                            <div class="bgout">
+                              <div class=" bg1">提議人數1%：{{ row[23] }}｜二階連署數10％：{{ row[24] }}｜罷免案投票：{{ row[25]
+                              }}</div>
+                              <div class=" bg1">
+                                一階連署遞交數：<span style="font-size: 1.4rem;">{{ row[19]
+                                  }}</span>
+                                <br>
+                                二階連署數：<span style="font-size: 1.4rem;">{{ row[20]
+                                }}</span>
+                                <br>
+                                <span v-if="row[21]" style="color: red;"> 收件進度
+                                  <span style="font-size: 1.4rem;color: red;">
+                                    {{ row[22] }}</span></span>
+                              </div>
+                              <span v-if="row[21]" class="updatetime"> (更新日期：{{
+                                row[21] }})</span>
                             </div>
                           </div>
                         </div>
-                        <span v-if="row[21]" class="updatetime"> (更新日期：{{
-                          row[21] }})</span>
-                        <h3 style="white-space: nowrap"> <img
-                            :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[0] + '.png'">
-                          {{ row[0] }}
-                        </h3>
                       </div>
-
                     </div>
                   </div>
                 </div>
-                <div class="layout_candidatedata_down">
-                  <div class="layout_candidatedata_down_border1 ">
-                    <h2 v-if="row[8]"> {{ row[8] }}</h2>
-                    <h2 v-else> 罷免{{ row[5] }}</h2>
-                    <div> {{ row[10] }} </div>
-                    <h2> 罷免相關資訊 </h2>
-                    <div>●選區：{{ row[3] }} {{ row[4] }} </div>
-                    <div>●寄件地址：{{ row[14] }}</div>
-                    <span style="font-size: 1rem;color:#D64937;">※最新罷免資訊以罷免團體官方公告為準</span>
-                  </div>
-                  <div class="layout_candidatedata_down_border2">
+                <div class="layout_candidatedata_down ">
+                  <div class="layout_candidatedata_down_border1 orange-bg">
                     <h2> 領銜人</h2>
-
                     <div class=" layout_candidatedata_down_border2_up">
-                      <div class="layout_candidatedata_down_border2_up">
+                      <div>
                         <div v-if="row[18] !== 'FALSE'">
                           <img class="profile"
-                            :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[17] + '.jpg?v=1'">
+                            :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/' + row[17] + '.jpg'">
                         </div>
                         <div v-else>
                           <img class="profile" src="https://www.ftvnews.com.tw/topics/taiwanrecall/img/無圖領銜.png">
-
                         </div>
                       </div>
                       <div class="layout_candidatedata_down_border2_up">
@@ -232,14 +213,32 @@ const copyUrl = async () => {
                         <div v-else> 暫無資訊 </div>
                       </div>
                     </div>
-                    <h2> 罷免理由 </h2>
-                    <div>
-                      <div v-html="formatText(row[11])"></div>
-                      <br>
-                      <span style="font-size: 1rem;color:#D64937;">
-                        ※上列罷免理由為罷免團體網站及宣傳內容，最終版以成案後的中選會公告為準。
-                      </span>
-                    </div>
+                  </div>
+                  <div class="layout_candidatedata_down_border1 orange-bg">
+                    <h2 v-if="row[8]"> {{ row[8] }}</h2>
+                    <h2 v-else> 罷免{{ row[5] }}</h2>
+                    <div> {{ row[10] }} </div>
+                  </div>
+                  <div class="layout_candidatedata_down_border1 orange-bg">
+                    <h2> 罷免相關資訊 </h2>
+                    <div>●選區：{{ row[3] }} {{ row[4] }} </div>
+                    <div>●寄件地址：{{ row[14] }}</div>
+                    <span style="font-size: 1rem;color:#D64937;">※最新罷免資訊以罷免團體官方公告為準</span>
+                  </div>
+
+
+
+
+                </div>
+                <div class="layout_candidatedata_down_border2">
+
+                  <h2> 罷免理由 </h2>
+                  <div class="content">
+                    <div v-html="formatText(row[11])"></div>
+                    <br>
+                    <span style="font-size: 1rem;color:#D64937;">
+                      ※上列罷免理由為罷免團體網站及宣傳內容，最終版以成案後的中選會公告為準。
+                    </span>
                   </div>
                 </div>
                 <div class="buttonall">
@@ -257,12 +256,9 @@ const copyUrl = async () => {
                 <h2 class="title">罷免大事紀</h2>
               </div>
               <br>
-              <!-- <div class="videobox2">
-                <iframe :src="'https://e.infogram.com/' + row[27] + '?src=embed'" height="1100" scrolling="no"
-                  frameborder="0" style="border:none;" allowfullscreen="allowfullscreen"></iframe>
-              </div> -->
+
               <div class="infogram_img">
-                <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/infogram/' + row[5] + '.jpg?v=1'">
+                <img :src="'https://www.ftvnews.com.tw/topics/taiwanrecall/img/infogram/' + row[5] + '.jpg?v=21'">
               </div>
             </div>
           </div>
@@ -270,7 +266,10 @@ const copyUrl = async () => {
       </div>
 
     </div>
+    <News />
+    <Footer />
   </div>
+
 </template>
 
 
@@ -291,6 +290,17 @@ const copyUrl = async () => {
   @media (min-width: 1400px) {
     @content;
   }
+}
+
+
+.bgout {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+
+  gap: 1rem;
+
+  @include pad {}
 }
 
 .infogram_img {
@@ -361,9 +371,10 @@ const copyUrl = async () => {
 }
 
 .orange-bg {
-  background: #ffddbec0;
-  border-left: 5px solid #DA8600;
+  background: #ffffff;
+  border-top: 5px solid #DA8600;
   width: 100%;
+  height: 100%;
 }
 
 .iframe-container {
@@ -403,7 +414,7 @@ const copyUrl = async () => {
   margin: auto;
 
   @include phone {
-    width: 100%;
+    width: 95%;
   }
 }
 
@@ -414,12 +425,16 @@ const copyUrl = async () => {
 }
 
 .profile {
-  max-width: 300px;
+
   width: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 0rem;
+
+  @include phone {
+    max-width: 300px;
+  }
+
 }
 
 
@@ -433,13 +448,13 @@ const copyUrl = async () => {
   @include pad {
     display: grid;
     grid-template-columns: 1fr 2fr;
-    gap: 2rem;
   }
 
 
   .profile_layout_right {
-    flex-direction: column;
+
     display: flex;
+    flex-direction: column;
     justify-content: center;
     margin: 0 auto;
     align-items: start;
@@ -458,7 +473,6 @@ const copyUrl = async () => {
 
 
   margin: 1rem auto;
-
   width: 95%;
   line-height: 150%;
 
@@ -468,25 +482,24 @@ const copyUrl = async () => {
 
   .layout_candidatedata {
     display: flex;
-    gap: 2rem;
+    gap: 0.5rem;
     flex-direction: column;
     max-width: 1500px;
     background: white;
-    border-radius: 15px;
+    border-radius: 8px;
     justify-content: center;
     margin: auto;
-    border: 4px solid orange;
+    background: #FFDDBE;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
 
     .layout_candidatedata_up {
-
-
       .layout_candidatedata_up_inner {
         display: flex;
-        gap: 1rem;
         flex-direction: column;
         justify-content: center;
         align-items: start;
-        margin: 1rem auto;
+        margin: auto;
         width: 95%;
         text-align: justify;
 
@@ -494,12 +507,12 @@ const copyUrl = async () => {
           flex-direction: row;
           display: grid;
           grid-template-columns: 1fr;
-          gap: 1rem
         }
 
         img {
           margin: 0 auto;
           width: 100%;
+          border-radius: 1000px;
         }
 
         h3 {
@@ -510,7 +523,10 @@ const copyUrl = async () => {
 
 
           @include pad {
-            font-size: 1.5rem;
+            font-size: 1.6rem;
+            text-align: center;
+            margin: 1rem auto;
+            width: fit-content;
           }
         }
 
@@ -546,7 +562,7 @@ const copyUrl = async () => {
   .layout_candidatedata_down {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 1rem;
     width: 95%;
     justify-content: center;
     margin: auto;
@@ -554,27 +570,38 @@ const copyUrl = async () => {
     @include pad {
       flex-direction: row;
       display: grid;
-      grid-template-columns: 1fr 2fr;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 1rem;
     }
 
     .layout_candidatedata_down_border1 {
-      border: 5px solid #FF7A00;
-      border-radius: 15px;
-      border-radius: 0px 30px 0px 30px;
-      padding: 1rem;
+
+
 
       div {
-        margin: 1rem auto;
+        display: flex;
+        margin: auto;
         line-height: 150%;
         font-size: 1.1rem;
+        flex-direction: column;
+        width: 95%;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.1rem;
+        text-align: justify;
 
-        @include pad {
+        @include phone {
           font-size: 1.2rem;
+
         }
 
         img {
           display: flex;
           justify-content: center;
+          border-radius: 100px;
+          object-fit: cover;
+          aspect-ratio: 1/1;
+          max-width: 150px;
         }
       }
     }
@@ -632,6 +659,21 @@ const copyUrl = async () => {
 
 }
 
+
+.layout_candidatedata_down_border2 {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem auto;
+  background: white;
+  border-top: 8px solid #DA8600;
+  width: 95%;
+
+  @include phone {
+    margin: 1rem auto;
+    width: 95%;
+
+  }
+}
 
 .black {
   width: 50px;
@@ -698,7 +740,6 @@ const copyUrl = async () => {
   div {
     padding: .5rem;
     border-radius: 10px;
-    border: 1px solid black;
     cursor: pointer;
   }
 
@@ -709,13 +750,17 @@ const copyUrl = async () => {
   }
 
   .button1 {
+    font-weight: 600;
     background-color: #DA8600;
     color: white;
+    box-shadow: rgba(0, 0, 0, 0.5) 3px 3px 3px;
   }
 
   .button2 {
+    font-weight: 600;
     color: #DA8600;
-    background-color: white
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.5) 3px 3px 3px;
   }
 }
 
@@ -784,8 +829,7 @@ h2 {
   text-align: center;
   font-size: 1.2rem;
   padding: 0 .5rem;
-  border-bottom: 4px solid black;
-  text-align: start;
+  text-align: center;
 
   @include pad {
     font-size: 1.6rem;
@@ -830,10 +874,11 @@ h2 {
 .back {
   color: black !important;
   border: 0px;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   margin: auto;
   margin-bottom: 1rem;
   border-bottom: 1px solid black;
+  font-weight: 600;
 }
 
 .updatetime {
@@ -845,15 +890,33 @@ h2 {
 }
 
 h1 {
-  font-size: 40px
+  font-size: 1.5rem;
+  width: fit-content;
+  margin: 1rem auto;
+  padding: .2rem .5rem;
+
+  @include phone {
+    font-size: 2rem;
+  }
+
+  @include pad {
+    font-size: 2.5rem;
+  }
+
 }
 
 .number-size {
   font-size: 2rem;
 }
 
+.number {
+
+  width: 100%;
+
+}
+
 .font-small {
-  font-size: 1.1rem !important;
+  font-size: 1.2rem !important;
 }
 
 h3 {
@@ -889,6 +952,7 @@ h3 {
 .time_stop {
   border-bottom: 0px;
   font-size: 1.5rem;
+  line-height: 150%;
   text-align: center;
   padding: 0;
   margin: 0
@@ -904,5 +968,76 @@ h3 {
 
 .title {
   border-bottom: 0px;
+}
+
+.bg1 {
+  padding: 1rem;
+  background: #ffeddc;
+}
+
+
+.progress-pic-style {
+  display: flex;
+  flex-direction: column;
+
+}
+
+
+
+.timerlayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 1rem auto 1rem;
+
+
+
+  .fake {
+    display: none;
+
+    @include pad {
+      display: grid;
+
+    }
+  }
+
+  .timer {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-top: .5rem;
+
+    @include pad {
+      display: grid;
+      margin-top: 1rem;
+    }
+  }
+}
+
+span {
+  color: rgba(0, 0, 0, 0.6);
+  margin: 1rem auto;
+  width: fit-content;
+  text-align: center;
+  width: 80%;
+  margin: auto;
+  line-height: 150%;
+  font-size: .9rem;
+
+  @include pad {
+    width: 90%;
+    font-size: .8rem;
+  }
+}
+
+.content {
+
+  width: 95%;
+  margin: auto;
+  padding-bottom: 1rem;
+  font-size: 1.1rem;
+  text-align: justify;
+
+  @include pad {
+    font-size: 1.2rem;
+  }
 }
 </style>

@@ -3,11 +3,8 @@
     <Header />
     <Banner />
     <NuxtPage />
-
-    <Video />
-    <News />
-    <XXfooter />
-
+    <!-- <News /> -->
+    <!-- <Footer /> -->
   </div>
 </template>
 
@@ -18,9 +15,9 @@ const siteId = 5318489;
 const hotjarVersion = 6;
 
 useHead({
-  title: "2025大罷免時代 全台連署資訊｜罷免名單、門檻看這裡",
+  title: "2025全台大罷免｜8/23即時開票結果、罷免清單查詢看這裡",
   meta: [
-    { property: "og:title", content: "2025大罷免時代 全台連署資訊｜罷免名單、門檻看這裡" },
+    { property: "og:title", content: "2025全台大罷免｜8/23即時開票結果、罷免清單查詢看這裡" },
     {
       property: "og:url",
       content: "https://www.ftvnews.com.tw/topics/taiwanrecall"
@@ -29,28 +26,18 @@ useHead({
       property: "og:image",
       content: "https://www.ftvnews.com.tw/topics/taiwanrecall/meta.jpg",
     },
-    { name: "description", content: "藍白兩黨強推爭議法案引爆民怨，全台進入大罷免時代。如何罷免立委？罷免門檻、連署程序是否合規？即時掌握全台罷免網站、連署進度與最新進展，民視新聞為您持續報導。" },
+    { name: "description", content: "藍白兩黨強推爭議法案引爆民怨，全台進入大罷免時代。連署進度、投票門檻、罷免清單查詢您一次看，即時掌握全台罷免網站、連署進度與最新進展，民視新聞為您持續報導。" },
     {
       property: "og:description",
-      content: "藍白兩黨強推爭議法案引爆民怨，全台進入大罷免時代。如何罷免立委？罷免門檻、連署程序是否合規？即時掌握全台罷免網站、連署進度與最新進展，民視新聞為您持續報導。",
+      content: "藍白兩黨強推爭議法案引爆民怨，全台進入大罷免時代。連署進度、投票門檻、罷免清單查詢您一次看，即時掌握全台罷免網站、連署進度與最新進展，民視新聞為您持續報導。",
     },
   ],
 });
 
-const loadInfogramScript = () => {
-  if (document.getElementById('infogram-async')) {
-    return;
-  }
-  const script = document.createElement('script');
-  script.async = true;
-  script.id = 'infogram-async';
-  script.src = '//e.infogram.com/js/dist/embed-loader-min.js';
-  document.head.appendChild(script);
-};
+
 
 
 onMounted(() => {
-  loadInfogramScript();
   Hotjar.init(siteId, hotjarVersion);
 });
 </script>
@@ -271,5 +258,9 @@ select {
   @include phone {
     background-image: url('https://www.ftvnews.com.tw/topics/taiwanrecall/img/arrowright.png');
   }
+}
+
+.a {
+  color: #5092e9 !important;
 }
 </style>

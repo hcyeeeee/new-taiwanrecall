@@ -11,14 +11,19 @@
   },
   "dependencies": {
     "@hotjar/browser": "^1.0.9",
+    "caniuse-lite": "^1.0.30001726",
+    "chart.js": "^4.5.0",
+    "chartjs-plugin-annotation": "^3.1.0",
     "naive-ui": "^2.41.0",
     "nuxt": "^3.15.4",
     "nuxt-gtag": "^3.0.2",
     "sass-loader": "^16.0.5",
     "vue": "latest",
+    "vue-countup-v3": "^1.4.2",
     "vue-router": "latest"
   },
   "devDependencies": {
+    "@nuxtjs/proxy": "^2.1.0",
     "sass-embedded": "^1.83.4"
   }
 }

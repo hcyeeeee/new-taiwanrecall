@@ -52,7 +52,7 @@ const fetchData = async () => {
     console.error('資料抓取失敗', err)
   }
 }
-// ✅ 整合票數資料 + voteurl
+// 整合票數資料 + voteurl
 const mergedData = computed(() => {
   if (!apiData.value?.T1?.detail) return []
 
@@ -73,12 +73,12 @@ const mergedData = computed(() => {
   )
 })
 
-// ✅ 根據網址過濾出要顯示的候選人資料
+// 根據網址過濾出要顯示的候選人資料
 const filteredData = computed(() =>
   mergedData.value.filter(item => item.voteurl === baurl)
 )
 
-// ✅ 票數格式化
+// 票數格式化
 const formatToWan = (num) => {
   if (!num) return '無資料'
   const n = Number(num)
